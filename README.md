@@ -1,4 +1,4 @@
 ```
 helm repo add metallb https://metallb.github.io/metallb
-helm install metallb metallb/metallb -f values.yaml
+helm upgrade --install -n metallb-system --create-namespace  metallb metallb/metallb -f values.yaml
 ```
